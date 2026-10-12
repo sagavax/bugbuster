@@ -176,3 +176,9 @@ button[name="note_application"]:hover {
     flex-wrap: wrap;
     box-sizing: border-box;
 }
+
+.note_text {
+ min-height: 100px;
+    width: 100%;
+    box-sizing: border-box;
+}
