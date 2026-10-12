@@ -49,7 +49,7 @@
                           //echo "<div class='note_tags'>" . GetNoteTags($note_id) . "</div>";
                           echo "<div class='note_tags'>" . GetNoteTags($note_id) ."</div>";
                           //echo "<button type='button' class='button small_button' name='note_tag'><i class='fa fa-plus'></i></button>";
-                          echo "<div style='width:20%; display:flex; justify-content:space-between; align-items:center; justify-content:flex-end; gap:10px;'>";
+                          echo "<div class='note_buttons'>";
                           if($note_application != ""){
                             //echo "<div class='note_application'>$note_application</div>";
                             echo "<button type='button' class='button small_button' name='note_application'>$note_application</button>";

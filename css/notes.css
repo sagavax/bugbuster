@@ -45,6 +45,9 @@
     gap: 10px;
 }
 
+.note_action {
+    height: 45px;
+ }
 
 .new_note input::placeholder {
     font-weight: normal;
@@ -74,13 +77,13 @@
     margin: 0 0 16px;
 }
 
-.note_application {
-    box-sizing: border-box;
+.note_buttons {
+    width: 20%;
+    height: 100%;
     display: flex;
     align-items: center;
     justify-content: flex-end;
     gap: 10px;
-    height:100%
 }
 
 
@@ -95,6 +98,15 @@
     cursor: pointer;
 }
 
+
+.note_action button[name="note_application"], .note_action button[name="delete_note"] {
+    box-sizing: border-box;
+    height: 100%;
+    padding-top: 0;
+    padding-bottom: 0;
+    line-height: 1;
+    white-space: nowrap;
+}
 
 button[name="note_application"]:hover {
     opacity: 0.8;
@@ -154,4 +166,14 @@ button[name="note_application"]:hover {
     gap: 5px;
     margin-top: 10px;
     width: 100%;
+}
+
+.note_tags {
+    width: 80%;
+    height:100%;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    margin-top: 0;
 }
