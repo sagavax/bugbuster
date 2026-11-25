@@ -247,12 +247,12 @@ input[type='checkbox'] {
 }   
 
 .diary_date {
-    display: flex;
+    float: left;
     width: 20%;
     font-size: 16px;
     /*color:#5cdb95;*/
     color: #2e6d4a;
-    align-items: center;
+    text-indent: 5px;
     height: 100%;
     font-weight: bolder;
 }
@@ -269,7 +269,6 @@ input[type='checkbox'] {
     min-height: 60px;
     padding: 5px;
     box-sizing: border-box;
-    padding:10px;
 }
 
 
