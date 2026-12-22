@@ -3,12 +3,14 @@
     include "../includes/dbconnect.php";
     include "../includes/functions.php";
 
-     $idea_id = (int)($_GET['idea_id'] ?? 0);
+    // pocet komentarov napadu: api.php?endpoint=idea_comments_count&idea_id=5
+    $idea_id = (int)($_GET['idea_id'] ?? 0);
 
-    $get_comments = "SELECT COUNT(*) as count FROM ideas_comments WHERE idea_id=$idea_id";
-    $result_comments = mysqli_query($link, $get_comments);
-    $comments = array();
-    while ($row = mysqli_fetch_assoc($result_comments)) {
-        $comments[] = $row;
-    }
-    echo json_encode($comments);
+    $stmt = mysqli_prepare($link, "SELECT COUNT(*) FROM ideas_comments WHERE idea_id = ?");
+    mysqli_stmt_bind_param($stmt, "i", $idea_id);
+    mysqli_stmt_execute($stmt);
+    mysqli_stmt_bind_result($stmt, $count);
+    mysqli_stmt_fetch($stmt);
+    mysqli_stmt_close($stmt);
+
+    echo json_encode(['count' => (int)$count]);
