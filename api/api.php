@@ -6,7 +6,7 @@ $method = $_SERVER['REQUEST_METHOD'];
 
 //echo $method . " " . $endpoint; // debug
 
-$allowed_endpoints = ['bugs', 'ideas', 'idea', 'bug','idea_comments', 'bug_comments','idea_comments_count', 'bug_comments_count']; // sem pridávaj nové endpointy
+$allowed_endpoints = ['bugs', 'ideas', 'idea', 'bug','idea_comments', 'bug_comments','idea_comments_count', 'bug_comments_count', 'bugs_count', 'ideas_count']; // sem pridávaj nové endpointy
 
 $method_map = [
     'GET'    => 'get',
