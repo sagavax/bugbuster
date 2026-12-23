@@ -77,9 +77,15 @@
 
 
 .application_list {
-    margin-top: 40px;
+    margin:  auto;
     display: flex;
-    flex-direction: column;
+    width: 100%;
+    flex-flow: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-sizing: border-box;
+    padding:15px
 }
 
 .application{

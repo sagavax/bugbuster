@@ -13,7 +13,7 @@
     <div class="main">
         <?php include ("includes/header.php") ?>
         
-    <div class="dashboard">
+   <!--  <div class="dashboard">
         <div class="small_dashboard">  
           <div class="dash-item" dash-item="applications">
                 Applications
@@ -52,7 +52,7 @@
                 Logout
             </div>
        </div>
-    </div>
+    </div> -->
 
 
         </div><!--dashboard-->

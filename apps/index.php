@@ -29,10 +29,6 @@
         <div class="content">
             <div class="application_wrap">
                 <div class="sidebar">
-                    <div class="sidebar_header">
-                        <h4>Application List</h4>
-                        <button type="button" name="add_app" class="button small_button"><i class="fas fa-plus"></i></button>
-                    </div><!-- sidebar_header-->
                     <div class="application_list">
                         <?php
                             //get list of the applicationa
@@ -67,7 +63,7 @@
                 </div><!-- sidebar-->
                 
                 <div class="application_details">
-                    <div class="app_tabs">
+                   <!--  <div class="app_tabs">
                         <button type="button" name="app_overview" class="button small_button">Overview</button>
                         <button type="button" name="app_bugs" class="button small_button">Bugs</button>
                         <button type="button" name="app_ideas" class="button small_button">Ideas</button>
@@ -75,7 +71,7 @@
                         <button type="button" name="app_github" class="button small_button">Github</button>
                         <button type="button" name="app_notes" class="button small_button">Notes</button>
                         <button type="button" name="app_tasks" class="button small_button">Tasks</button>
-                    </div><!-- app_tabs-->
+                    </div> ==app_tabs-->
                     <div class="app_content">
 
                     </div>            
