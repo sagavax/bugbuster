@@ -1,7 +1,11 @@
 var add_new_app_action = document.querySelector(".add_new_app_action");
-var add_new_app_dialog = document.querySelector(".add_new_app_dialog");
+var new_app_dialog = document.querySelector(".add_new_app_dialog");
 var application_list = document.querySelector(".application_list");
 var modal_add_github_repo = document.querySelector(".modal_add_github_repo");
+
+document.querySelector(".add_new_app_button button").addEventListener("click", function() {
+    new_app_dialog.showModal();
+});
 
 add_new_app_action.addEventListener("click", function(event) {
     if (event.target.tagName === 'BUTTON') {
@@ -62,7 +66,7 @@ function addNewApplication(appTitle, appShortTitle,appDescription) {
         if (this.readyState == 4 && this.status == 200) {
             //document.querySelector(".application_list").innerHTML = this.responseText;
             reloadApplications();
-            add_new_app_dialog.close();
+            new_app_dialog.close();
         }
     };
     xhttp.open("POST", "applications_create_new.php", true);

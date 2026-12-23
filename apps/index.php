@@ -19,6 +19,7 @@
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.4.1/css/all.css">
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
     <script type="text/javascript" defer src="../js/app_tabs.js?<?php echo time(); ?>"></script>
+    <script type="text/javascript" defer src="../js/apps.js?<?php echo time(); ?>"></script>
     <link rel='shortcut icon' href='../letter-b.png'>
 
 </head>
@@ -80,8 +81,7 @@
         </div><!-- content -->
 
             <div class="list">
-                <div class="add_new_app_button"><button type="button" class="button small_button"
-                        onclick="document.querySelector('.add_new_app_dialog').showModal();"><i
+                <div class="add_new_app_button"><button type="button" class="button small_button"><i
                             class="fa fa-plus"></i></button></div>
                 
             </div><!-- list-->
