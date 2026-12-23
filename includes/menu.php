@@ -1,9 +1,12 @@
 <?php
-   $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? "https://" : "http://";
-   // Názov domény
-   $host = $_SERVER['HTTP_HOST'];
-   // Koreňová cesta (bez /includes napr.)
-    $base = $protocol . $host."/bugbuster";
+
+    $currAddress = $_SERVER['SERVER_NAME'];
+
+   if($currAddress == 'localhost') {
+        $base = "http://localhost/bugbuster";
+    } else {
+        $base = "https://bugbuster.tmisura.sk";
+    }  
 ?>
 
 <ul>
